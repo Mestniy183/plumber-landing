@@ -2,7 +2,7 @@ import { headerAnimation } from "./js/modules/header.js";
 import { burger } from "./js/modules/burger.js";
 import { getCurrentYear } from "./js/modules/getCurrentYear.js";
 import 'virtual:svg-icons-register'
-// import './css/index.css'
+import './css/index.css'
 
 
 
