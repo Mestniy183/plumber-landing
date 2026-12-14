@@ -81,6 +81,7 @@ export default defineConfig(({ command, mode }) => {
                     index: resolve(process.cwd(), "index.html"),
                     policy: resolve(process.cwd(), "policy.html"),
                     price: resolve(process.cwd(), "price.html"),
+                    zamenaSmesitelya: resolve(process.cwd(), "zamena-smesitelya.html"),
                     yandex: resolve(process.cwd(), "yandex_4c41d9965c1dacf4.html")
                 },
                 output: {
