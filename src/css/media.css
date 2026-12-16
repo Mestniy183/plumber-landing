@@ -139,7 +139,7 @@
 
   .header__contacts {
     width: auto;
-    gap: 20px;
+    gap: clamp(10px, 8.96px + 1.08vw, 20px);
     padding: 12px 10px 12px 10px;
     order: 2;
   }
@@ -166,12 +166,12 @@
   }
 
   .header__contacts-icon {
-    height: 36px;
+    height: clamp(24px, -9.71px + 4.46vw, 36px);
   }
 
   .header__contacts-icon svg {
-    width: 36px;
-    height: 36px;
+    width: clamp(24px, -9.71px + 4.46vw, 36px);
+    height: clamp(24px, -9.71px + 4.46vw, 36px);
   }
 
   .header__nav {
@@ -353,7 +353,7 @@
 
   .header__content {
     justify-content: space-between;
-    gap: 26px;
+    gap: clamp(10px, -11.25px + 6.47vw, 26px);
   }
 
   .header__contacts {
@@ -363,16 +363,16 @@
     opacity: 1;
     border: none;
     border-radius: 0;
-    width: auto;
-    display: block;
+    width: 100%;
+    display: flex;
     justify-content: normal;
-    align-items: normal;
     padding: 0;
     order: 1;
   }
 
   .header__contacts-link {
-    display: none;
+    margin: 0 auto;
+    border: none;
   }
 
   .header__list {
@@ -390,11 +390,6 @@
 
   .hero__list-item {
     align-items: center;
-  }
-
-  .header__contacts-icon svg {
-    width: 36px;
-    height: 42px;
   }
 
   .about {
@@ -614,6 +609,9 @@
 }
 
 @media (max-width: 430px) {
+  .header__contacts-icon:last-child {
+    display: none;
+  }
   .hero {
     height: 600px;
   }
