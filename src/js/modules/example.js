@@ -81,13 +81,13 @@ export async function createExamples() {
     </div>
     <div class="example__change">
       <div class="example__btns">
-        <button class="example__btn btn-reset">
-          <svg class="example__slider-arrow slider-arrow">
+        <button class="example__btn btn-reset" aria-label="Предыдущее фото">
+          <svg class="example__slider-arrow slider-arrow" aria-hidden="true">
             <use xlink:href="#example/left-arrow"></use>
           </svg>
         </button>
-        <button class="example__btn btn-reset">
-          <svg class="example__slider-arrow slider-arrow">
+        <button class="example__btn btn-reset" aria-label="Следующее фото">
+          <svg class="example__slider-arrow slider-arrow" aria-hidden="true">
             <use xlink:href="#example/right-arrow"></use>
           </svg>
         </button>   
