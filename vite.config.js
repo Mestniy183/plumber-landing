@@ -24,6 +24,7 @@ function typografPlugin({ enabled = true, options = {} } = {}) {
                     ["<\\?php", "\\?>"],
                     ["<no-typography>", "</no-typography>"],
                 ],
+                disableRule: ["ru/other/phone-number"],
                 ...options
             });
             return tp.execute(html)
